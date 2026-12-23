@@ -242,6 +242,7 @@ container-all{
   min-width: 400px;
 }
 
+/* border around content on a small screen */
 @media screen and (max-width: 768px){
   container-all{
     min-width: 0;
